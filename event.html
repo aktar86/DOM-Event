@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event handler</title>
+</head>
+<body>
+    <h1 id="text-title">Event Handler Text</h1>
+    <button id="update-title">update title</button>
+
+    <p id="set-para">No name is her</p>
+    <input type="text" id="new-para">
+    <button id="btn-update-Para">Update Paragraph</button>
+
+    <script>
+        document.getElementById('btn-update-Para').addEventListener('click', function(){
+            const getNewParagraph = document.getElementById('new-para').value;
+            // console.log(getNewParagraph)
+            const updateParagraph = document.getElementById('set-para');
+            // console.log(updateParagraph)
+            updateParagraph.innerText = getNewParagraph;
+            document.getElementById('new-para').value = '';
+        })
+    </script>
+    <script src="./handler.js"></script>
+</body>
+</html>
